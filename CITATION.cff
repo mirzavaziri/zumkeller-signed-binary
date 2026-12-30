@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Deciding the Zumkeller property for even numbers: verification code"
+authors:
+  - family-names: Mirzavaziri
+    given-names: Madjid
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Yaqubi
+    given-names: Daniel
+    affiliation: "University of Torbat-e Jam"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/mirzavaziri/zumkeller-signed-binary"
+keywords:
+  - Zumkeller numbers
+  - practical numbers
+  - abundant numbers
+  - signed binary expansion
+  - Frobenius number
+  - Fibonacci numbers

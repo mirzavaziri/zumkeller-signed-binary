@@ -1,0 +1,12 @@
+{
+  "title": "Deciding the Zumkeller property for even numbers: verification code",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Standard-library Python code that recomputes, mostly against brute force, the signed binary criterion for even Zumkeller numbers 2^a m (sum of s_d d = 0 with odd |s_d| <= 2^(a+1) - 1), the head and tail decomposition, the first-hit test for tails with two prime factors, the abundant numbers 2^a qr for a <= 8 and the non-Zumkeller ones among them, the thresholds A(m) <= Z(m) <= P(m) for all odd non-square m <= 200000, numbers k = tau(d) sigma(d) with d | k, and the abundant Fibonacci numbers F_12p for primes p <= 5000.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["Zumkeller numbers", "practical numbers", "abundant numbers", "signed binary expansion", "Frobenius number", "Fibonacci numbers"]
+}
