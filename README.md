@@ -1,5 +1,7 @@
 # Deciding the Zumkeller property for even numbers
 
+Archived version: [doi:10.5281/zenodo.25810622](https://doi.org/10.5281/zenodo.25810622).
+
 A positive integer `n` is a **Zumkeller number** when its divisors can be split into two sets with equal sums
 (OEIS A083207). Write `n = 2^a m` with `m` odd and `N = 2^(a+1) - 1`. Then `n` is Zumkeller exactly when
 

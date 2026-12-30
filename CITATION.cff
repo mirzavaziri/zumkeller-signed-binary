@@ -11,6 +11,7 @@ authors:
 version: "1.0"
 license: MIT
 repository-code: "https://github.com/mirzavaziri/zumkeller-signed-binary"
+doi: "10.5281/zenodo.25810622"
 keywords:
   - Zumkeller numbers
   - practical numbers
